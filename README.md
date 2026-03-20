@@ -20,3 +20,12 @@ psql -U postgres -d library_db -f sql/schema.sql
 ```bash
 java -jar build/libs/book-library.jar
 ```
+
+## Выполненные требования
+- Язык программирования: __Java__
+- Работа с __базой данных__ (PostgreSQL) через __JDBC__
+- Приложение работает через __консольное меню__
+- Данные хранятся в __реляционной базе данных__ PostgreSQL
+
+## Даталогическая схема базы данных
+![schema.png](image/schema.png)
